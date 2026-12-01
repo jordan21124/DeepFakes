@@ -1,114 +1,104 @@
 <!DOCTYPE html>
-<html lang="es-AR" w-tid="1">
-<head w-tid="3">
-
-
-<link rel="stylesheet" href="https://api.websim.com/fonts.css?v=5e95089a81930e5d36039f4b8706be43ad6bf922">
-<style class="websim-injected websim-ios-mobile-fix">
-/* iOS zoom prevention and overscroll behavior - injected by WebSim */
-html, body {
-  touch-action: pan-x pan-y;
-  -webkit-text-size-adjust: 100%;
-  overscroll-behavior: none;
-  overscroll-behavior-y: none;
-}
-input, textarea, select {
-  font-size: max(1rem, 16px) !important;
-}
-</style>
-<script class="websim-injected">__WEBSIM_DATA__={"home":false,"hostOrigin":"https://websim.com","apiOrigin":"https://api.websim.com","isTopLevelFrame":false,"project_id":"kr0yblm77z2ms1z3d84d","preview":true,"activityCaptureMode":"on","route":{"type":"project","id":"kr0yblm77z2ms1z3d84d"},"baseUrl":"https://websim.com/p/kr0yblm77z2ms1z3d84d"}</script>
-<script class="websim-injected" src="https://api.websim.com/dist/index.js?v=5e95089a81930e5d36039f4b8706be43ad6bf922"></script>
-<meta charset="UTF-8" w-tid="5"/>
-<meta name="viewport" content="width=device-width, initial-scale=1.0" w-tid="7"/>
-<title w-tid="9">Deepfakes e IA</title>
-<link rel="stylesheet" href="styles.css" w-tid="11"/>
+<html lang="es-AR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Trabajo práctico sobre deepfakes, inteligencia artificial, ingeniería social y seguridad informática.">
+  <title>Deepfakes e IA | Jordan Ojeda</title>
+  <link rel="stylesheet" href="styles.css">
 </head>
-<body w-tid="13">
-<header class="hero" w-tid="15">
-  <p class="tag" w-tid="17">Trabajo práctico · Seguridad Informática</p>
-  <h1 w-tid="19">Deepfakes e Inteligencia Artificial:<br w-tid="21"/>la nueva cara de la ingeniería social</h1>
-  <p class="meta" w-tid="23">Jordan Ojeda — 6.º año · Secundaria</p>
-</header>
+<body>
+  <header class="hero">
+    <p class="tag">Trabajo práctico · Seguridad Informática</p>
+    <h1>Deepfakes e Inteligencia Artificial:<br>la nueva cara de la ingeniería social</h1>
+    <p class="meta">Jordan Ojeda — 6.º año · Secundaria</p>
+  </header>
 
-<main w-tid="25">
-  <section id="descripcion" w-tid="27">
-    <h2 w-tid="29">Descripción</h2>
-    <p w-tid="31">Los <strong w-tid="33">deepfakes</strong> son videos, imágenes o audios falsos generados con inteligencia artificial que imitan el rostro y la voz de personas reales con un realismo difícil de distinguir. En los últimos años dejaron de ser una curiosidad tecnológica y se convirtieron en una herramienta de <strong w-tid="35">ingeniería social</strong>: estafas financieras, suplantación de identidad, extorsión y desinformación. Este trabajo investiga cómo funcionan, qué casos reales ocurrieron (incluidos varios en Argentina) y cómo podemos defendernos, un aspecto casi nuevo dentro de la materia, ya que la mayoría de los contenidos clásicos de seguridad (phishing, malware, contraseñas) quedan cortos frente a un atacante que puede "ser" literalmente alguien de confianza.</p>
-  </section>
+  <main>
+    <section id="introduccion">
+      <h2>Introducción</h2>
+      <p>La inteligencia artificial permite crear o modificar imágenes, videos y audios para imitar a personas reales. Esto genera nuevos riesgos: podemos creer que estamos viendo o escuchando a alguien cuando en realidad se trata de un contenido falso.</p>
+    </section>
 
-  <section id="objetivo" w-tid="37">
-    <h2 w-tid="39">Objetivo</h2>
-    <ul w-tid="41">
-      <li w-tid="43">Comprender qué es un deepfake y con qué tecnologías se produce (redes generativas adversarias o GAN, y modelos de clonación de voz).</li>
-      <li w-tid="45">Analizar casos reales y recientes de estafas con deepfakes, a nivel mundial y en Argentina.</li>
-      <li w-tid="47">Identificar señales que permiten detectar un contenido sintético.</li>
-      <li w-tid="49">Proponer prácticas concretas de verificación y prevención aplicables a la vida diaria de un estudiante.</li>
-    </ul>
-  </section>
+    <section id="descripcion">
+      <h2>¿Qué son los deepfakes?</h2>
+      <p>Un <strong>deepfake</strong> es una imagen, un video o un audio creado o modificado mediante inteligencia artificial para imitar a una persona real.</p>
+      <p>La palabra combina <strong>deep learning</strong> (aprendizaje profundo) y <strong>fake</strong> (falso).</p>
+      <p>Por ejemplo, se puede crear un video donde una persona parece decir algo que nunca dijo, o un audio que imita la voz de un familiar.</p>
+    </section>
 
-  <section id="desarrollo" w-tid="51">
-    <h2 w-tid="53">Desarrollo</h2>
+    <section id="funcionamiento">
+      <h2>¿Cómo funcionan los deepfakes?</h2>
+      <p>Para generar un deepfake, la inteligencia artificial sigue varias etapas:</p>
+      <h3>1. Recopilar información</h3>
+      <p>El sistema utiliza fotografías, videos o grabaciones de voz de la persona que se quiere imitar.</p>
+      <h3>2. Analizar y aprender</h3>
+      <p>Analiza ese material y aprende características como los gestos, las expresiones, los movimientos de la cara, el tono de voz y la forma de hablar.</p>
+      <h3>3. Generar contenido</h3>
+      <p>Con lo aprendido, crea un contenido nuevo. Por ejemplo, puede hacer que un rostro aparezca en otro video o generar un audio con una voz parecida a la original.</p>
+      <h3>4. Mejorar el resultado</h3>
+      <p>Por último, intenta que el resultado parezca real, ajustando los movimientos de los labios, la iluminación y las expresiones.</p>
+      <p>Una tecnología utilizada para esto son las <strong>redes generativas adversarias (GAN)</strong>. Funcionan mediante dos sistemas: uno genera el contenido y el otro intenta detectar sus errores. Ese proceso ayuda a mejorar el resultado.</p>
+    </section>
 
-    <h3 w-tid="55">1. ¿Qué son y cómo funcionan?</h3>
-    <p w-tid="57">Un deepfake se construye principalmente con <strong w-tid="59">redes generativas adversarias (GAN)</strong>: dos redes neuronales compiten, una genera contenido falso y la otra intenta detectar si es real; con cada ronda, el falso mejora. A esto se suman los modelos de <strong w-tid="61">clonación de voz</strong>, que con apenas unos segundos de audio de una persona pueden recrear su forma de hablar. Antes se necesitaba un estudio técnico enorme; hoy hay aplicaciones y sitios gratuitos que lo hacen en minutos desde un celular, lo que democratizó la tecnología… también para el delito.</p>
+    <section id="usos">
+      <h2>¿Para qué se utilizan?</h2>
+      <p>Los deepfakes no siempre tienen una finalidad negativa. También pueden utilizarse en el doblaje de películas, la educación, los efectos especiales y la medicina. Por ejemplo, pueden ayudar a recrear la voz de personas que perdieron la capacidad de hablar.</p>
+      <p>El problema aparece cuando se utilizan sin autorización para engañar, difundir información falsa o hacerse pasar por otra persona.</p>
+    </section>
 
-    <h3 w-tid="63">2. Casos reales recientes</h3>
-    <ul w-tid="65">
-      <li w-tid="67"><strong w-tid="69">Hong Kong, 2024:</strong> un empleado de la firma de ingeniería Arup transfirió unos <strong w-tid="71">25 millones de dólares</strong> después de participar en una videollamada con el "director financiero" y varios compañeros… que eran todos deepfakes.</li>
-      <li w-tid="73"><strong w-tid="75">Argentina, estafas con voz clonada:</strong> se difundieron casos de llamadas y audios de WhatsApp donde una IA imitaba la voz de un familiar pidiendo dinero urgente, una evolución de la vieja "estafa del falso familiar". También circularon deepfakes de deportistas y políticos promocionando inversiones falsas (el clásico "cuento del tóxico" 2.0).</li>
-      <li w-tid="77"><strong w-tid="79">Fraude corporativo global:</strong> consultoras de ciberseguridad reportan un crecimiento constante de intentos de fraude con voz sintética contra empresas, aprovechando la confianza que genera escuchar "la voz" de un jefe.</li>
-    </ul>
+    <section id="estafas">
+      <h2>Deepfakes e ingeniería social</h2>
+      <p>La <strong>ingeniería social</strong> consiste en engañar o manipular a una persona para conseguir información, dinero o acceso a determinados sistemas.</p>
+      <p>Un ejemplo es recibir un audio de WhatsApp con la voz de un familiar que pide dinero porque supuestamente tiene una emergencia. Otro caso puede ser una videollamada falsa donde alguien se hace pasar por un jefe y solicita una transferencia.</p>
+      <p>Estos engaños aprovechan la confianza que tenemos en las personas que conocemos.</p>
+    </section>
 
-    <h3 w-tid="81">3. ¿Por qué funciona tan bien?</h3>
-    <p w-tid="83">La ingeniería social no ataca a la máquina sino a la <strong w-tid="85">persona</strong>: explota la confianza, la urgencia y la autoridad. Un deepfake potencia esos tres factores al mismo tiempo. La seguridad tradicional nos enseñó a desconfiar de un mail con faltas de ortografía; pero ¿cómo dudamos de la voz de nuestra madre o del rostro de nuestro jefe en una videollamada? Ese es el nuevo problema de seguridad: la <strong w-tid="87">crisis de la confianza en lo digital</strong>.</p>
+    <section id="caso">
+      <h2>Caso real: Hong Kong (2024)</h2>
+      <p>En 2024, un empleado de la empresa de ingeniería Arup, en Hong Kong, recibió una solicitud para realizar una transferencia de dinero de manera confidencial.</p>
+      <p>Para confirmar la solicitud, participó en una videollamada en la que aparecían el supuesto director financiero y otros compañeros. Sin embargo, las personas que veía y escuchaba habían sido recreadas mediante inteligencia artificial.</p>
+      <p>El empleado creyó que hablaba realmente con sus compañeros y realizó una transferencia de aproximadamente <strong>25 millones de dólares</strong>.</p>
+      <p>Este caso demuestra que los deepfakes pueden utilizarse para cometer grandes estafas. Los delincuentes aprovecharon la confianza del empleado, en lugar de vulnerar directamente los sistemas informáticos de la empresa.</p>
+    </section>
 
-    <h3 w-tid="89">4. Cómo detectar y defenderse</h3>
-    <ul w-tid="91">
-      <li w-tid="93">Señales visuales: parpadeo irregular, iluminación inconsistente, labios que no coinciden perfecto con el audio, manos o dedos raros.</li>
-      <li w-tid="95">Señales de audio: entonación "plana", pausas artificiales, falta de ruido de fondo natural.</li>
-      <li w-tid="97">Defensa principal: <strong w-tid="99">verificar por otro canal</strong>. Cortar y llamar a la persona por su número conocido; acordar con la familia una "palabra clave" de seguridad; desconfiar de toda urgencia con dinero de por medio.</li>
-      <li w-tid="101">A nivel tecnológico, se desarrollan detectores de contenido sintético y estándares de trazabilidad (metadatos que marcan contenido generado por IA).</li>
-    </ul>
-  </section>
+    <section id="deteccion">
+      <h2>¿Cómo podemos detectar un deepfake?</h2>
+      <p>Aunque cada vez son más difíciles de reconocer, podemos prestar atención a algunas señales:</p>
+      <ul>
+        <li><strong>En videos:</strong> comprobar si los labios coinciden con el audio, si las expresiones parecen naturales y si la iluminación es coherente.</li>
+        <li><strong>En audios:</strong> prestar atención a la pronunciación, las pausas y la forma de hablar.</li>
+      </ul>
+      <p>Estas señales no siempre son suficientes. Por eso, lo más importante es verificar la información por otro medio, por ejemplo, llamando a la persona a su número habitual.</p>
+    </section>
 
-  <section id="conclusion" w-tid="103">
-    <h2 w-tid="105">Conclusión</h2>
-    <p w-tid="107">Los deepfakes muestran que la seguridad informática ya no es solo un problema técnico: es un problema de <strong w-tid="109">confianza</strong>. La tecnología que permite hacerlos no es buena ni mala en sí misma, pero en manos de estafadores convierte en sospechoso lo que antes era prueba de identidad: una voz, una cara, un video. Como usuarios, la defensa más realista no es un antivirus sino un hábito: <strong w-tid="111">verificar siempre por un segundo canal</strong> antes de actuar, especialmente si hay urgencia y dinero. Como futuros ciudadanos digitales, además, nos toca exigir regulación y educación: la mejor vacuna contra un video falso es una población que sabe que los videos falsos existen.</p>
-  </section>
+    <section id="proteccion">
+      <h2>¿Cómo podemos protegernos?</h2>
+      <ul>
+        <li>No confiar automáticamente en un audio o video.</li>
+        <li>Verificar las solicitudes de dinero por otro medio.</li>
+        <li>No compartir información personal con desconocidos.</li>
+        <li>Utilizar contraseñas seguras y activar la verificación en dos pasos.</li>
+        <li>Evitar compartir demasiada información personal en redes sociales.</li>
+      </ul>
+      <p>También es importante informar a otras personas sobre estos riesgos, porque cualquiera puede convertirse en víctima de un engaño.</p>
+    </section>
 
-  <section id="audiovisual" w-tid="113">
-    <h2 w-tid="115">Soporte audiovisual</h2>
-    <p w-tid="117">Videos de referencia (en español y actuales) sobre los casos y conceptos tratados en el desarrollo.</p>
-    <div class="videos" w-tid="119">
-      <a class="video-card" href="https://www.youtube.com/results?search_query=deepfakes+estafa+seguridad+inform%C3%A1tica+espa%C3%B1ol+2025" target="_blank" rel="noopener" w-tid="121">
-        <span class="vc-emoji" w-tid="123">🎬</span>
-        <span w-tid="125"><strong w-tid="127">Deepfakes y estafas</strong><br w-tid="129"/>Búsqueda actualizada: "deepfakes estafa seguridad informática" (2024–2025, español)</span>
-      </a>
-      <a class="video-card" href="https://www.youtube.com/results?search_query=clonaci%C3%B3n+de+voz+IA+estafas+WhatsApp+espa%C3%B1ol" target="_blank" rel="noopener" w-tid="131">
-        <span class="vc-emoji" w-tid="133">🎙️</span>
-        <span w-tid="135"><strong w-tid="137">Clonación de voz por IA</strong><br w-tid="139"/>Búsqueda actualizada: "clonación de voz IA estafas WhatsApp" (español)</span>
-      </a>
-      <a class="video-card" href="https://www.youtube.com/results?search_query=c%C3%B3mo+detectar+un+deepfake+espa%C3%B1ol" target="_blank" rel="noopener" w-tid="141">
-        <span class="vc-emoji" w-tid="143">🔍</span>
-        <span w-tid="145"><strong w-tid="147">Cómo detectar un deepfake</strong><br w-tid="149"/>Búsqueda actualizada: "cómo detectar un deepfake" (español)</span>
-      </a>
-      <a class="video-card" href="https://www.youtube.com/results?search_query=estafa+videollamada+deepfake+Hong+Kong+25+millones+espa%C3%B1ol" target="_blank" rel="noopener" w-tid="151">
-        <span class="vc-emoji" w-tid="153">💼</span>
-        <span w-tid="155"><strong w-tid="157">Caso Arup (Hong Kong, 2024)</strong><br w-tid="159"/>Búsqueda: "estafa videollamada deepfake Hong Kong 25 millones" (español)</span>
-      </a>
-    </div>
-  </section>
+    <section id="conclusion">
+      <h2>Conclusión</h2>
+      <p>Los deepfakes demuestran que la inteligencia artificial puede ser una herramienta muy útil, pero también puede generar problemas cuando se utiliza para engañar a otras personas.</p>
+      <p>Actualmente no podemos confiar únicamente en lo que vemos o escuchamos en internet. La mejor forma de protegernos es aprender cómo funciona esta tecnología, verificar la información y pensar antes de actuar cuando recibimos un mensaje sospechoso.</p>
+    </section>
 
-  <section id="actividad" w-tid="161">
-    <h2 w-tid="163">Actividad práctica: ¿Detector de deepfakes?</h2>
-    <p w-tid="165">Poné a prueba lo que aprendiste. Elegí la opción correcta en cada caso.</p>
-    <div id="quiz" w-tid="167"></div>
-    <div id="quiz-result" class="hidden" w-tid="169"></div>
-  </section>
-</main>
+    <section id="actividad">
+      <h2>Actividad práctica: ¿Detector de deepfakes?</h2>
+      <p>Poné a prueba lo que aprendiste. Elegí la opción correcta en cada caso.</p>
+      <div id="quiz"></div>
+      <div id="quiz-result" class="hidden"></div>
+    </section>
+  </main>
 
-<footer w-tid="171">Trabajo práctico de Seguridad Informática · Jordan Ojeda · 6.º año</footer>
-
-<script src="app.js" w-tid="173"></script>
+  <footer>Trabajo práctico de Seguridad Informática · Jordan Ojeda · 6.º año</footer>
+  <script src="app.js"></script>
 </body>
 </html>
